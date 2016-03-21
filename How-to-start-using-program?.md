@@ -5,7 +5,7 @@ You can download VS2015 Community Edition from [here](https://go.microsoft.com/f
 3. On your rigth you can see Solution Explorer and ToolsRentSystem.Database folder with 3 files
 4. In Sql Server create new Database (recomended name ToolsRentDatabase)
 5. If you chose recomended name, just copy-pase DatabaseCreationScript and DatabaseCreationStoredProcedure into Sql Server and execute. If no, change name near USE to your DB name
-6. Then copy-paste-execute InsertScript
+6. Then copy-paste-execute InsertScript (don't forget to change name, if needed)
 7. Congrats, now you have database with some values.
 8. Run program (pss default user login\password user1\user1) You can change them in SQl Server in tblOperator
 9. In order to create new RentOrder select Avalible tools and Show customers. Then select 1 ROW in each table and press Create order
